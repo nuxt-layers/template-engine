@@ -33,6 +33,7 @@ The governing architecture and approved design are normative. Project links poin
 | Publisher | [CONTRACT.md](https://github.com/nuxt-layers/publisher/blob/master/CONTRACT.md) | Caller-side content ownership |
 | Configuration | [CONTRACT.md](https://github.com/nuxt-layers/configuration/blob/master/CONTRACT.md) | Caller-side policy and effective settings |
 | Page Builder | [Presentation record](https://github.com/nuxt-layers/architecture/blob/master/docs/presentation/page-builder/presentation-record.md) | Downstream conceptual consumer |
+| Page Builder contract | [CONTRACT.md](https://github.com/nuxt-layers/page-builder/blob/master/CONTRACT.md) | Downstream consumer binding |
 | Architecture technical resources | [RESOURCES.md](https://github.com/nuxt-layers/architecture/blob/master/RESOURCES.md) | Reviewed technical references: ECMA-262 edition 17, ECMA-402 edition 13, CLDR 48, RFC 3986, RFC 8259, WHATWG HTML, Liquid and OWASP ASVS; apply only the approved profile |
 | Unicode | [Unicode 17.0](https://www.unicode.org/versions/Unicode17.0.0/) | Selected case mapping and character data; verify exact implementation data before acceptance |
 | ECMA-402 | [13th edition](https://402.ecma-international.org/13.0/) | Normative number-formatting semantics |
