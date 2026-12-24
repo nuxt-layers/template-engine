@@ -1,0 +1,9 @@
+# Machine-assisted development instructions
+
+Retrieve and apply the current accepted architecture instructions, development protocol and applicable accepted decisions and standards (entries *Architecture instructions*, *Development protocol* and the decision rows in [RESOURCES.md](RESOURCES.md)). Use the approved conceptual design and this repository's [CONTRACT.md](CONTRACT.md) to establish ownership, scope and interfaces. Consume other artefacts only through their published public contracts.
+
+Work within the authorised scope; preserve unrelated work and report evidence, limitations and material decisions in the owning pull request. Do not execute tests or builds, merge protected branches, or change accepted architecture without explicit authorisation. Do not invent missing contracts or claim unverified functionality. Keep repository-specific instructions limited to genuine local requirements.
+
+## Repository-specific requirements
+
+Template Engine is a stateless technical library for deterministic, bounded parsing, validation, expansion and typed expression evaluation. Use the approved design and CONTRACT.md as canonical records. Preserve the six root exports, versioned schema and catalogue, context-sensitive escaping, deterministic resource ceilings and profile compatibility. Do not add a Nuxt runtime, storage, provider, arbitrary code execution, callbacks, network access, business logic, IAM or publication. The caller owns authorised snapshots and disclosure. Use `shared/` for environment-independent code when implementation is authorised, with independent Node/browser consumers and compiled root exports. Use the type-only canonical Error Normalisation catalogue. Preserve all contract-conformance and security gates, including G3 and G4, without claiming verification or running tests without authorisation. Consume applicable shared tooling via Resources.
