@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1",
+  "name": "@nuxt-layers/template-engine",
+  "version": "0.0.0",
+  "classification": "technical",
+  "status": "target-contract",
+  "provides": [
+    {
+      "capability": "TemplateEngine",
+      "contractVersion": "1",
+      "interfaces": [
+        "parse-template",
+        "validate-template",
+        "expand-template",
+        "describe-profile",
+        "evaluate-expression",
+        "template-error-catalogue"
+      ]
+    }
+  ],
+  "requires": [
+    {
+      "capability": "ErrorNormalisation",
+      "contractVersion": "^1",
+      "optional": false,
+      "purpose": "Design/type-only schema-1 canonical Catalogue and Definition; no runtime projection dependency."
+    }
+  ],
+  "publicExports": [
+    "."
+  ]
+}
